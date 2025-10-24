@@ -1,4 +1,4 @@
-package tevolution
+package main
 
 import (
 	"math"

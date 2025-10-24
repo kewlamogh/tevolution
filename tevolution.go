@@ -1,8 +1,9 @@
-package tevolution
+package main
 
 import (
 	"fmt"
 	"math/rand"
+	"os"
 	"slices"
 	"time"
 )
@@ -21,6 +22,8 @@ var people = []Individual{ // starting population
 // -------
 
 func main() {
+	target = []rune(os.Args[1])
+
 	defer func() {
 		if r := recover(); r != nil {
 			fmt.Println("Population died.")
